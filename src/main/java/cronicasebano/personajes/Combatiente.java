@@ -117,6 +117,6 @@ public abstract class Combatiente {
 
     @Override
     public String toString() {
-        return String.format("%s (%s, nv %d) %d/%d PV", nombre, getTipo(), nivel, vidaActual, vidaMaxima);
+        return String.format("%s (%s, nv %d) %d/%d puntos de vida", nombre, getTipo(), nivel, vidaActual, vidaMaxima);
     }
 }
