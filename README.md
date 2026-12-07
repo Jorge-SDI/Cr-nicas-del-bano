@@ -4,6 +4,9 @@ Resolución al examen ordinario de Diseño Y POO.
 Descripción propia resumida del programa.
 Simulación de consola del videojuego de rol "Crónicas de Ébano".
 
+Explicación detallada en el siguiente enlace:
+[Video de explicación del sistema](https://drive.google.com/file/d/1lRRlmVabj0T-qHP8IVud0yXcySAaDT58/view?usp=sharing)
+
 ## Diseño UML del sistema 
 ![Diagrama UML](evidencias_ejecucion/UML_CDE.png)
 
@@ -35,19 +38,6 @@ Simulación de consola del videojuego de rol "Crónicas de Ébano".
 - **Polimorfismo en los objetos:** `Objeto.usar(Personaje)` es abstracto ya que cualquier objeto es usado de una forma u otra. `Pocion` cura al usarse y se consume;
   `Arma` se equipa y permanece en el inventario.
 - Los personajes eliminados siguen en la lista del equipo hasta que este se disuelve, pero ya no pueden atacar ni recibir ataques.
-
-## Fórmulas para los ataques de los personajes y enemigos
-
-| Combatiente | Ataque base mediante el método (`calcularAtaque`)                                                           |
-|---|-------------------------------------------------------------------------------------------------------------|
-| Guerrero | `fuerza + 2 × nivel`                                                                                        |
-| Mago | `2 × poderMagico + nivel`, gasta 10 de maná por ataque; si no tiene maná suficiente, el daño de ataque es 0 |
-| Arquero | `punteria + nivel`, gasta 1 flecha por ataque; sin flechas no ataca (=0)                                    |
-| Orco | `5 + 2 × nivel`                                                                                             |
-| Dragón | `12 + 3 × nivel` (a igual nivel, siempre más que el Orco)                                                   |
-
-**Daño real de un ataque** : `calcularAtaque() + daño base del arma equipada (solo para los personajes) + bonus`.
-Por ejemplo un mago sin maná pero con un arma equipada todavía golpea con el daño del arma.
 
 **Vida:** nunca baja de 0 ni supera la vida máxima. Una poción restaura con `min(vidaMaxima, vida + vidaRestaurada)` para precisamente evitar una cura por poción exceda la vida máxima.
 
