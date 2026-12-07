@@ -4,6 +4,10 @@ Resolución al examen ordinario de Diseño Y POO.
 Descripción propia resumida del programa.
 Simulación de consola del videojuego de rol "Crónicas de Ébano".
 
+## Diseño UML del sistema 
+![Diagrama UML](evidencias_ejecucion/UML_CDE.png)
+
+
 ## Paquetes
 
 | Paquete | Clases |
